@@ -151,6 +151,12 @@ FILMS = [
 
 # ---------- 新聞 / 專訪 ----------
 PRESS = [
+ dict(outlet="Stony Brook Manhattan · Review", date="2026-12-16", lang="en",
+      title_en="Cinematic Romantics: Chin-En Gau Presents ‘A Journey of Jack (And Tom)’", title_zh="Cinematic Romantics: Chin-En Gau Presents ‘A Journey of Jack (And Tom)’",
+      url="https://stonybrookmanhattan.substack.com/p/cinematic-romantics-ching-en-gau",
+      blurb_en="A review of the October 30 screening of A Journey of Jack (and Tom) and the Q&A that followed — on its picaresque road-trip spirit, its “stolen” DIY shots and camcorder footage, and how it finds romance in the run-down.",
+      blurb_zh="針對 10 月 30 日《A Journey of Jack (and Tom)》放映及映後座談的影評：談它流浪漢式的公路精神、「偷拍」般的 DIY 鏡頭與攝影機畫面，以及如何從破敗中找到浪漫。",
+      quote_en="“This movie, on the other hand, is full of heart.”", quote_zh=""),
  dict(outlet="Bold Journey Magazine", date="2026-11-24", lang="en",
       title_en="Meet Chin-En Gau", title_zh="Meet Chin-En Gau",
       url="https://boldjourney.com/meet-chin-en-gau-2/",
