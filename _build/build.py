@@ -342,11 +342,11 @@ write("about.html", shell("About — Chin-En Gau", about, active="about"))
 # ---------------- PRESS ----------------
 items = ""
 for a in sorted(PRESS, key=lambda a: a["date"] or "0000", reverse=True):
-    q = f'<blockquote>{bi(a["quote_en"] or a["quote_zh"], a["quote_zh"] or a["quote_en"])}</blockquote>' if (a["quote_en"] or a["quote_zh"]) else ""
+    q = f'<blockquote>{bi(a["quote_en"], a["quote_zh"])}</blockquote>' if (a["quote_en"] or a["quote_zh"]) else ""
     date = a["date"] if a["date"] else ""
     items += f'''
   <a class="press rv" href="{a["url"]}" target="_blank" rel="noopener">
-    <div class="pmeta"><span class="outlet">{a["outlet"]}</span><span class="date">{date}</span></div>
+    <div class="pmeta"><span class="outlet">{bi(a["outlet_en"], a["outlet_zh"])}</span><span class="date">{date}</span></div>
     <div>
       <h3>{bi(a["title_en"], a["title_zh"])}</h3>
       <p>{bi(a["blurb_en"], a["blurb_zh"])}</p>
@@ -357,7 +357,7 @@ for a in sorted(PRESS, key=lambda a: a["date"] or "0000", reverse=True):
 press = f'''
 <div class="wrap">
   <header class="phead">
-    <p class="crumb"><a href="index.html">Home</a><span>/</span>Press</p>
+    <p class="crumb"><a href="index.html">{bi("Home","首頁")}</a><span>/</span>{bi("Press","報導")}</p>
     <h1>{bi("Press &amp; Interviews","報導與專訪")}</h1>
     <p class="lead">{bi("Features, interviews and podcasts.","媒體報導、專訪與 Podcast。")}</p>
   </header>
